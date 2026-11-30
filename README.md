@@ -8,7 +8,7 @@ Nana Yaw A. Osafo, Ronald Doku, John Kwagyan, Danda B. Rawat, William M. Souther
 
 Projection-based debiasing removes a demographic direction from a model's internal representation. Earlier safety gates, including GBP-Audit (IEEE CogMI 2025), decide whether to erase from the angle between the bias direction and the task direction. On diabetes risk models trained on three pooled NHANES cycles (N = 7,487, survey-weighted prevalence 12.5%):
 
-- **Angle-only coherence** correlates with the AUROC loss from linear erasure at Spearman ρ = 0.28 (p = 0.24) and approves erasure in all 20 attribute-seed cases, including losses of up to 0.25 AUROC.
+- **Angle-only coherence** correlates with the AUROC loss from linear erasure at Spearman ρ = 0.28 (p = 0.24). With its original 0.30 cutoff it approves erasure in all 20 attribute-seed cases, including mean losses of up to 0.25 AUROC per attribute and up to 0.39 in a single case.
 - **Impact-weighted coherence**, a closed-form pre-intervention statistic, correlates at ρ = 0.96. A threshold fitted on development seeds is correct on 20 of 20 held-out decisions, against 9 of 20 for the angle.
 - **Routing.** Across five linear intervention families, 12 of the 17 clinical refusals meet a linear erasure criterion, all through mean-matching translation. A rule on impact and the outcome base-rate gap predicts the three-way verdict with 88.7% held-out accuracy (59% majority baseline), and refuses all 30 synthetic cases built to be entangled.
 - **Nonlinear re-test.** Against a random-partition control, only 4 of the 12 recoveries survive a nonlinear probe. Mean-matching conditions on the attribute in order to apply itself, so it leaves group membership exactly recoverable through ReLU ties (`18_ties_demo.py`).
